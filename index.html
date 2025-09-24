@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Image Forensics</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🔍Fake Image Detector</h1>
+
+        <!-- ✅ Image Preview (Will Show Selected Image) -->
+        <img id="imagePreview" src="#" alt="Uploaded Image" style="display: none; width: 100%; border-radius: 10px; margin-bottom: 15px;"/>
+
+        <!-- ✅ File Upload -->
+        <input type="file" id="imageInput" accept="image/*" onchange="previewImage(event)">
+
+        <!-- ✅ Analyze Button -->
+        <button onclick="analyzeImage()">Analyze Image</button>
+    </div>
+
+    <script src="logic.js"></script>
+</body>
+</html>

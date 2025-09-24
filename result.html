@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analysis Result</title>
+    <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📊 Image Analysis Result</h1>
+
+        <!-- ✅ Show uploaded image -->
+        <img id="resultImage" src="#" alt="Uploaded Image" style="width: 100%; border-radius: 10px; margin-bottom: 15px;"/>
+
+        <p><strong>Status:</strong> <span id="status"></span></p>
+
+        <button onclick="searchOnGoogle()">🔍 Search on Google</button>
+        <button onclick="goBack()">🔙 Analyze Another Image</button>
+    </div>
+
+    <script>
+        function goBack() {
+            window.location.href = "index.html";
+        }
+
+        document.addEventListener("DOMContentLoaded", function () {
+            document.getElementById("status").textContent = localStorage.getItem("status") || "No result";
+            document.getElementById("resultImage").src = localStorage.getItem("imageUrl");
+
+            // ✅ Auto-open Google Search after analysis
+            searchOnGoogle();
+        });
+
+        function searchOnGoogle() {
+            let imageUrl = localStorage.getItem("imageUrl");
+            if (!imageUrl) {
+                alert("❌ No image URL found. Analyze an image first!");
+                return;
+            }
+            window.open(`https://www.google.com/searchbyimage?image_url=${encodeURIComponent(imageUrl)}`, "_blank");
+        }
+    </script>
+</body>
+</html>

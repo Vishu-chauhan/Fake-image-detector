@@ -1,0 +1,133 @@
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Background with Cyberpunk Glow */
+body {
+    background: radial-gradient(circle at 50% 50%, #000428, #004e92);
+    color: #ffffff;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+}
+
+/* Glass-like Container */
+.container {
+    max-width: 500px;
+    background: rgba(0, 0, 0, 0.7); /* Solid background, no blur */
+    padding: 30px;
+    border-radius: 15px;
+    border: 2px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+.container:hover {
+    transform: scale(1.02);
+    box-shadow: 0px 10px 25px rgba(0, 212, 255, 0.7);
+}
+
+/* Heading with Neon Glow */
+h1 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #00eaff;
+    font-weight: 700;
+    text-shadow: 0 0 10px #00eaff;
+}
+
+/* Image Preview */
+#imagePreview {
+    max-width: 100%;
+    border-radius: 12px;
+    border: 2px solid #00eaff;
+    margin-bottom: 15px;
+    display: none;
+    box-shadow: 0px 0px 15px rgba(0, 212, 255, 0.5);
+}
+
+/* File Input */
+input[type="file"] {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #00eaff;
+    border-radius: 8px;
+    background-color: #1e1e1e;
+    color: white;
+    outline: none;
+    cursor: pointer;
+    transition: border-color 0.3s ease-in-out;
+}
+
+input[type="file"]:hover {
+    border-color: #ff00ff;
+}
+
+/* Buttons with Neon Glow */
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #00eaff, #ff00ff);
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: all 0.3s ease-in-out;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #ff00ff, #00eaff);
+    transform: scale(1.08);
+    box-shadow: 0px 0px 20px rgba(0, 212, 255, 0.8);
+}
+
+/* Result Section */
+#results {
+    margin-top: 20px;
+    text-align: left;
+    background: rgba(0, 0, 0, 0.8); /* Solid background, no blur */
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 212, 255, 0.4);
+}
+
+/* Status Text */
+#status {
+    color: #00eaff;
+    font-weight: bold;
+    font-size: 18px;
+    text-shadow: none; /* No blur effect */
+}
+
+/* Google Search Button */
+#googleSearchBtn {
+    display: none;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .container {
+        width: 90%;
+        padding: 20px;
+    }
+    
+    h1 {
+        font-size: 22px;
+    }
+    
+    button {
+        font-size: 14px;
+    }
+}
